@@ -1,0 +1,69 @@
+{
+  "name": "SNIPER-X",
+  "description": "SNIPER-X WhatsApp bot. Deploy your own instance and provide your own private session.",
+  "repository": "https://github.com/AhmedFluX/SNIPER-X",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "sniper-x",
+    "baileys"
+  ],
+  "stack": "container",
+  "env": {
+    "SESSION_ID": {
+      "description": "Your own WhatsApp session string. Keep it private; never share it publicly.",
+      "required": true
+    },
+    "PREFIX": {
+      "description": "Command prefix.",
+      "required": false,
+      "value": "."
+    },
+    "SUDO": {
+      "description": "Optional owner/admin phone numbers, comma-separated.",
+      "required": false,
+      "value": ""
+    },
+    "BOT_LANG": {
+      "description": "Bot language code.",
+      "required": false,
+      "value": "en"
+    },
+    "ALWAYS_ONLINE": {
+      "description": "Show the bot number as online.",
+      "required": false,
+      "value": "false"
+    },
+    "AUTO_STATUS_VIEW": {
+      "description": "Automatically view statuses.",
+      "required": false,
+      "value": "false"
+    },
+    "SEND_READ": {
+      "description": "Send read receipts.",
+      "required": false,
+      "value": "false"
+    },
+    "WARN_LIMIT": {
+      "description": "Maximum warnings before action.",
+      "required": false,
+      "value": "3"
+    },
+    "DISABLE_START_MESSAGE": {
+      "description": "Disable startup message.",
+      "required": false,
+      "value": "false"
+    },
+    "AJOIN": {
+      "description": "Accept group join requests if enabled.",
+      "required": false,
+      "value": "false"
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "standard-1x"
+    }
+  }
+}
